@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Cube Lab</string>
+    <string name="title_activity_main">Cube Lab</string>
+    <string name="package_name">com.cubelab.app</string>
+    <string name="custom_url_scheme">com.cubelab.app</string>
+</resources>
